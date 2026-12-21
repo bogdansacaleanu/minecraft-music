@@ -1,0 +1,6 @@
+# Only the resource pack zip goes to GitHub. Songs, scripts, cache and datapack stay on this PC.
+/*
+!/.gitignore
+!/output/
+/output/*
+!/output/CustomMusic-ResourcePack.zip
